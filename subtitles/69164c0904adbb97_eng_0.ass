@@ -1,0 +1,367 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.63,0:00:03.30,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.60,0:00:17.06,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:55.93,0:00:57.97,Default,,0,0,0,,[thunder rolling]
+Dialogue: 0,0:01:02.10,0:01:04.56,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:11.99,0:01:14.03,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:01:31.26,0:01:32.51,Default,,0,0,0,,Hike!
+Dialogue: 0,0:01:32.55,0:01:33.68,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:01:36.39,0:01:38.73,Default,,0,0,0,,(Boseman on TV)
+Dialogue: 0,0:01:38.77,0:01:40.56,Default,,0,0,0,,'He's a one-man offense. '
+Dialogue: 0,0:01:41.94,0:01:43.48,Default,,0,0,0,,'A repeat performance
+Dialogue: 0,0:01:43.52,0:01:45.15,Default,,0,0,0,,against that tough Tech team
+Dialogue: 0,0:01:45.19,0:01:46.36,Default,,0,0,0,,all but guarantees Rogers
+Dialogue: 0,0:01:46.40,0:01:48.49,Default,,0,0,0,,'a big-buck pro contract. '
+Dialogue: 0,0:01:50.28,0:01:52.99,Default,,0,0,0,,Sounds like it's off to the pros
+Dialogue: 0,0:01:53.03,0:01:54.70,Default,,0,0,0,,Maybe. But he's right.
+Dialogue: 0,0:01:54.74,0:01:57.45,Default,,0,0,0,,The scouts will be watching me
+Dialogue: 0,0:01:57.49,0:02:00.79,Default,,0,0,0,,Oh, no sweat.
+Dialogue: 0,0:02:00.83,0:02:03.04,Default,,0,0,0,,[chuckling]
+Dialogue: 0,0:02:03.08,0:02:04.46,Default,,0,0,0,,I can help out my folks.
+Dialogue: 0,0:02:04.50,0:02:06.67,Default,,0,0,0,,Maybe even put my sister
+Dialogue: 0,0:02:07.63,0:02:09.13,Default,,0,0,0,,Time for "Boseman's Bloopers. "
+Dialogue: 0,0:02:09.17,0:02:11.55,Default,,0,0,0,,Boy, they were coming off
+Dialogue: 0,0:02:11.59,0:02:12.93,Default,,0,0,0,,'Heavily favored
+Dialogue: 0,0:02:12.97,0:02:15.01,Default,,0,0,0,,'Rudy Lovell
+Dialogue: 0,0:02:15.05,0:02:16.97,Default,,0,0,0,,'One for the shortest fight
+Dialogue: 0,0:02:17.01,0:02:19.35,Default,,0,0,0,,'the other
+Dialogue: 0,0:02:19.39,0:02:20.56,Default,,0,0,0,,'Goalie Rick Gale came up with'
+Dialogue: 0,0:02:20.60,0:02:23.19,Default,,0,0,0,,'a novel way
+Dialogue: 0,0:02:23.23,0:02:25.48,Default,,0,0,0,,'Rather unorthodox,
+Dialogue: 0,0:02:25.52,0:02:26.90,Default,,0,0,0,,'But effective. '
+Dialogue: 0,0:02:29.02,0:02:30.52,Default,,0,0,0,,'And here's top seed
+Dialogue: 0,0:02:30.57,0:02:31.74,Default,,0,0,0,,'making it look like'
+Dialogue: 0,0:02:31.78,0:02:33.78,Default,,0,0,0,,'she's in the wrong racket. '
+Dialogue: 0,0:02:33.82,0:02:36.32,Default,,0,0,0,,Seriously, though, this was
+Dialogue: 0,0:02:36.36,0:02:38.91,Default,,0,0,0,,from some
+Dialogue: 0,0:02:38.95,0:02:40.03,Default,,0,0,0,,I'll say.
+Dialogue: 0,0:02:40.08,0:02:42.17,Default,,0,0,0,,[knock on door]
+Dialogue: 0,0:02:46.67,0:02:49.51,Default,,0,0,0,,Telegram for Brian Rogers.
+Dialogue: 0,0:02:49.54,0:02:51.17,Default,,0,0,0,,Uh, here you go.
+Dialogue: 0,0:02:51.21,0:02:52.75,Default,,0,0,0,,Good evening, gentlemen.
+Dialogue: 0,0:02:57.59,0:02:59.22,Default,,0,0,0,,This is weird.
+Dialogue: 0,0:02:59.26,0:03:00.80,Default,,0,0,0,,Let me see.
+Dialogue: 0,0:03:03.43,0:03:06.35,Default,,0,0,0,,"Dear Brian,
+Dialogue: 0,0:03:06.39,0:03:09.81,Default,,0,0,0,,"And remember,
+Dialogue: 0,0:03:09.86,0:03:12.78,Default,,0,0,0,,I'm betting on it.
+Dialogue: 0,0:03:13.57,0:03:15.07,Default,,0,0,0,,As I said.
+Dialogue: 0,0:03:15.11,0:03:16.53,Default,,0,0,0,,- Weird.
+Dialogue: 0,0:03:24.50,0:03:26.42,Default,,0,0,0,,[engine starting]
+Dialogue: 0,0:03:26.46,0:03:29.55,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:03:34.38,0:03:36.42,Default,,0,0,0,,Hike, hike, hut!
+Dialogue: 0,0:03:36.47,0:03:38.14,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:03:39.55,0:03:42.43,Default,,0,0,0,,(Boseman)
+Dialogue: 0,0:03:42.47,0:03:44.89,Default,,0,0,0,,Brian Rogers is having
+Dialogue: 0,0:03:44.93,0:03:46.47,Default,,0,0,0,,of his collegiate career.
+Dialogue: 0,0:03:47.56,0:03:49.69,Default,,0,0,0,,Come on, Brian, get it together.
+Dialogue: 0,0:03:51.61,0:03:54.03,Default,,0,0,0,,[panting]
+Dialogue: 0,0:03:54.07,0:03:56.70,Default,,0,0,0,,Uh, uh, let-let's try a run.
+Dialogue: 0,0:03:56.74,0:03:57.82,Default,,0,0,0,,Off tackle.
+Dialogue: 0,0:03:57.86,0:03:59.40,Default,,0,0,0,,On third and twenty-five?
+Dialogue: 0,0:03:59.45,0:04:01.04,Default,,0,0,0,,We need to pass!
+Dialogue: 0,0:04:01.08,0:04:02.83,Default,,0,0,0,,Oh, uh, yeah.
+Dialogue: 0,0:04:02.87,0:04:04.75,Default,,0,0,0,,Yeah, yeah, sure, pass.
+Dialogue: 0,0:04:04.79,0:04:06.92,Default,,0,0,0,,Are you okay, man?
+Dialogue: 0,0:04:06.96,0:04:09.50,Default,,0,0,0,,Yeah, yeah. No-no problem.
+Dialogue: 0,0:04:12.29,0:04:14.92,Default,,0,0,0,,The ball is snapped.
+Dialogue: 0,0:04:14.96,0:04:17.00,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:04:18.72,0:04:20.72,Default,,0,0,0,,[growling]
+Dialogue: 0,0:04:20.76,0:04:22.80,Default,,0,0,0,,Aah! No!
+Dialogue: 0,0:04:22.85,0:04:24.10,Default,,0,0,0,,Don't hurt me.
+Dialogue: 0,0:04:24.14,0:04:25.31,Default,,0,0,0,,Don't hurt me!
+Dialogue: 0,0:04:25.35,0:04:27.39,Default,,0,0,0,,[audience booing]
+Dialogue: 0,0:04:36.11,0:04:39.03,Default,,0,0,0,,[man laughing]
+Dialogue: 0,0:04:39.07,0:04:41.41,Default,,0,0,0,,[panting]
+Dialogue: 0,0:04:41.45,0:04:43.91,Default,,0,0,0,,Uh, and-and scary.
+Dialogue: 0,0:04:43.95,0:04:47.66,Default,,0,0,0,,- I couldn't...
+Dialogue: 0,0:04:47.70,0:04:50.49,Default,,0,0,0,,We're gonna take you to
+Dialogue: 0,0:04:55.21,0:04:57.38,Default,,0,0,0,,(Robin)
+Dialogue: 0,0:04:57.42,0:04:58.71,Default,,0,0,0,,'The guy totally freaked'
+Dialogue: 0,0:04:58.76,0:05:00.30,Default,,0,0,0,,right there on the field.
+Dialogue: 0,0:05:00.34,0:05:02.59,Default,,0,0,0,,Brian Rogers. The Rock.
+Dialogue: 0,0:05:02.64,0:05:05.31,Default,,0,0,0,,He was under
+Dialogue: 0,0:05:05.35,0:05:06.35,Default,,0,0,0,,'You can never tell when... '
+Dialogue: 0,0:05:06.39,0:05:08.48,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:05:16.48,0:05:17.48,Default,,0,0,0,,click
+Dialogue: 0,0:05:17.53,0:05:19.83,Default,,0,0,0,,'Uh-oh. Time to punch in. '
+Dialogue: 0,0:05:20.95,0:05:22.33,Default,,0,0,0,,[grappling gun shot]
+Dialogue: 0,0:05:22.36,0:05:25.41,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:05:32.33,0:05:34.21,Default,,0,0,0,,Oh, no. Not him.
+Dialogue: 0,0:05:34.25,0:05:35.79,Default,,0,0,0,,Come on. This way.
+Dialogue: 0,0:05:44.14,0:05:45.47,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:05:45.51,0:05:48.60,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:05:53.90,0:05:55.99,Default,,0,0,0,,Aah!
+Dialogue: 0,0:06:03.86,0:06:05.95,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:06:10.29,0:06:11.42,Default,,0,0,0,,Robin!
+Dialogue: 0,0:06:11.87,0:06:13.21,Default,,0,0,0,,swoosh
+Dialogue: 0,0:06:13.25,0:06:14.84,Default,,0,0,0,,He don't stop.
+Dialogue: 0,0:06:14.88,0:06:16.17,Default,,0,0,0,,That's 'cause he don't know
+Dialogue: 0,0:06:16.21,0:06:18.67,Default,,0,0,0,,when to quit!
+Dialogue: 0,0:06:18.71,0:06:20.55,Default,,0,0,0,,crash
+Dialogue: 0,0:06:23.05,0:06:25.14,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:30.43,0:06:33.35,Default,,0,0,0,,Robin, give me a hand.
+Dialogue: 0,0:06:35.15,0:06:36.74,Default,,0,0,0,,I...
+Dialogue: 0,0:06:36.77,0:06:38.77,Default,,0,0,0,,I-I can't.
+Dialogue: 0,0:06:38.82,0:06:41.24,Default,,0,0,0,,Hey, Batman, catch this.
+Dialogue: 0,0:06:41.90,0:06:43.53,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:43.57,0:06:44.78,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:06:44.82,0:06:46.70,Default,,0,0,0,,swoosh
+Dialogue: 0,0:06:46.74,0:06:47.99,Default,,0,0,0,,Aah!
+Dialogue: 0,0:06:49.49,0:06:51.03,Default,,0,0,0,,No!
+Dialogue: 0,0:06:53.21,0:06:55.09,Default,,0,0,0,,No!
+Dialogue: 0,0:07:01.09,0:07:02.34,Default,,0,0,0,,[grappling gun shot]
+Dialogue: 0,0:07:05.59,0:07:06.84,Default,,0,0,0,,swoosh
+Dialogue: 0,0:07:10.43,0:07:11.77,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:07:11.81,0:07:13.90,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:07:18.23,0:07:20.32,Default,,0,0,0,,Oh, my.
+Dialogue: 0,0:07:25.70,0:07:27.33,Default,,0,0,0,,crash
+Dialogue: 0,0:07:27.36,0:07:30.11,Default,,0,0,0,,(robber #1)
+Dialogue: 0,0:07:30.16,0:07:31.66,Default,,0,0,0,,Bat got your tongue?
+Dialogue: 0,0:07:31.70,0:07:34.33,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:07:34.37,0:07:36.54,Default,,0,0,0,,This will take care of bird boy.
+Dialogue: 0,0:07:41.50,0:07:43.59,Default,,0,0,0,,crash
+Dialogue: 0,0:07:52.81,0:07:54.35,Default,,0,0,0,,Alright, Robin.
+Dialogue: 0,0:07:54.39,0:07:56.18,Default,,0,0,0,,Pull yourself together.
+Dialogue: 0,0:07:56.23,0:07:58.36,Default,,0,0,0,,[panting]
+Dialogue: 0,0:07:58.40,0:07:59.99,Default,,0,0,0,,I, I was scared to death.
+Dialogue: 0,0:08:00.02,0:08:02.11,Default,,0,0,0,,I, I couldn't even think.
+Dialogue: 0,0:08:02.15,0:08:04.28,Default,,0,0,0,,It was so unreal.
+Dialogue: 0,0:08:10.87,0:08:13.08,Default,,0,0,0,,It's too strange
+Dialogue: 0,0:08:13.12,0:08:15.33,Default,,0,0,0,,would have panic attacks
+Dialogue: 0,0:08:15.37,0:08:16.62,Default,,0,0,0,,I still can't believe it.
+Dialogue: 0,0:08:16.66,0:08:19.50,Default,,0,0,0,,I, I could've gotten you killed!
+Dialogue: 0,0:08:19.54,0:08:22.21,Default,,0,0,0,,Calm down.
+Dialogue: 0,0:08:31.72,0:08:33.14,Default,,0,0,0,,Did you see this?
+Dialogue: 0,0:08:34.06,0:08:37.02,Default,,0,0,0,,The screwy telegram? Sure.
+Dialogue: 0,0:08:38.19,0:08:40.15,Default,,0,0,0,,Hey, what's this?
+Dialogue: 0,0:08:40.81,0:08:42.15,Default,,0,0,0,,Our lead.
+Dialogue: 0,0:08:43.82,0:08:45.86,Default,,0,0,0,,[purring]
+Dialogue: 0,0:08:50.03,0:08:51.91,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:08:57.66,0:09:00.75,Default,,0,0,0,,I suspect the chemical
+Dialogue: 0,0:09:02.50,0:09:04.00,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:09:04.92,0:09:06.96,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:09:09.51,0:09:11.97,Default,,0,0,0,,- Nothing's happening.
+Dialogue: 0,0:09:14.60,0:09:16.44,Default,,0,0,0,,[growling]
+Dialogue: 0,0:09:17.14,0:09:19.23,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:09:21.35,0:09:23.48,Default,,0,0,0,,[yowling]
+Dialogue: 0,0:09:23.52,0:09:25.27,Default,,0,0,0,,Just as I thought.
+Dialogue: 0,0:09:26.15,0:09:28.82,Default,,0,0,0,,[meowing]
+Dialogue: 0,0:09:28.86,0:09:32.24,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:09:32.28,0:09:34.87,Default,,0,0,0,,So whenever you or Brian
+Dialogue: 0,0:09:34.91,0:09:36.41,Default,,0,0,0,,got agitated...
+Dialogue: 0,0:09:36.45,0:09:37.66,Default,,0,0,0,,The stuff kicks in
+Dialogue: 0,0:09:37.70,0:09:40.45,Default,,0,0,0,,turning our excitement to fear.
+Dialogue: 0,0:09:40.50,0:09:43.34,Default,,0,0,0,,But how long is this gonna last?
+Dialogue: 0,0:09:43.38,0:09:46.34,Default,,0,0,0,,I'm afraid there's only
+Dialogue: 0,0:09:46.38,0:09:48.55,Default,,0,0,0,,The professor of fear himself.
+Dialogue: 0,0:09:48.59,0:09:50.09,Default,,0,0,0,,The Scarecrow.
+Dialogue: 0,0:09:50.72,0:09:51.80,Default,,0,0,0,,Oh, it can't be.
+Dialogue: 0,0:09:51.84,0:09:53.88,Default,,0,0,0,,He's locked up in Arkham.
+Dialogue: 0,0:09:55.35,0:09:56.81,Default,,0,0,0,,Isn't he?
+Dialogue: 0,0:09:58.56,0:10:01.65,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:10:03.40,0:10:04.53,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:10:22.79,0:10:24.92,Default,,0,0,0,,This is for Jonathan Crane.
+Dialogue: 0,0:10:24.96,0:10:26.21,Default,,0,0,0,,I got it!
+Dialogue: 0,0:10:27.25,0:10:28.92,Default,,0,0,0,,(guard)
+Dialogue: 0,0:10:28.96,0:10:30.75,Default,,0,0,0,,'A scarecrow's gotta love that. '
+Dialogue: 0,0:10:30.80,0:10:32.84,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:10:39.64,0:10:42.39,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:10:47.90,0:10:49.78,Default,,0,0,0,,You're not supposed to be here.
+Dialogue: 0,0:10:49.82,0:10:51.91,Default,,0,0,0,,But the Scarecrow is.
+Dialogue: 0,0:10:51.94,0:10:54.44,Default,,0,0,0,,Uh, what, what do you mean?
+Dialogue: 0,0:10:54.49,0:10:55.99,Default,,0,0,0,,He's in his cell.
+Dialogue: 0,0:10:56.03,0:10:58.83,Default,,0,0,0,,- I'd like to make sure of that.
+Dialogue: 0,0:10:58.87,0:11:01.62,Default,,0,0,0,,I-I, I just saw him
+Dialogue: 0,0:11:01.66,0:11:04.33,Default,,0,0,0,,Then you won't mind
+Dialogue: 0,0:11:05.37,0:11:07.58,Default,,0,0,0,,No! No, you can't do that.
+Dialogue: 0,0:11:07.63,0:11:09.88,Default,,0,0,0,,It's-it's against the rules.
+Dialogue: 0,0:11:15.26,0:11:16.64,Default,,0,0,0,,Stay with him, Robin.
+Dialogue: 0,0:11:17.30,0:11:19.01,Default,,0,0,0,,F-fine with me.
+Dialogue: 0,0:11:19.05,0:11:22.14,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:11:28.90,0:11:30.69,Default,,0,0,0,,The cowl is familiar
+Dialogue: 0,0:11:30.73,0:11:32.44,Default,,0,0,0,,but I'm blanking on the face.
+Dialogue: 0,0:11:32.48,0:11:34.57,Default,,0,0,0,,[cackling]
+Dialogue: 0,0:11:50.46,0:11:52.17,Default,,0,0,0,,No. Don't go in.
+Dialogue: 0,0:11:52.21,0:11:54.13,Default,,0,0,0,,Don't do it. No!
+Dialogue: 0,0:11:56.76,0:11:58.01,Default,,0,0,0,,Don't!
+Dialogue: 0,0:11:58.05,0:11:59.18,Default,,0,0,0,,Wait.
+Dialogue: 0,0:12:03.06,0:12:05.10,Default,,0,0,0,,[chair creaking]
+Dialogue: 0,0:12:07.19,0:12:08.69,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:12:08.73,0:12:11.78,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:12:16.61,0:12:18.70,Default,,0,0,0,,[cackling]
+Dialogue: 0,0:12:21.70,0:12:24.45,Default,,0,0,0,,Twenty-seven eight,
+Dialogue: 0,0:12:24.49,0:12:26.95,Default,,0,0,0,,Twenty-eight thousand dollars.
+Dialogue: 0,0:12:27.00,0:12:30.21,Default,,0,0,0,,It's a pleasure doing business.
+Dialogue: 0,0:12:30.25,0:12:32.88,Default,,0,0,0,,You've been winning
+Dialogue: 0,0:12:34.21,0:12:36.92,Default,,0,0,0,,You may call me Lucky.
+Dialogue: 0,0:12:36.96,0:12:39.21,Default,,0,0,0,,Yeah, well, Lucky
+Dialogue: 0,0:12:39.26,0:12:40.30,Default,,0,0,0,,that's what you must be
+Dialogue: 0,0:12:40.34,0:12:42.68,Default,,0,0,0,,''cause I ain't seen you lose. '
+Dialogue: 0,0:12:42.72,0:12:45.51,Default,,0,0,0,,Not even once
+Dialogue: 0,0:12:45.56,0:12:47.06,Default,,0,0,0,,Yes, well
+Dialogue: 0,0:12:47.10,0:12:49.31,Default,,0,0,0,,I make my own luck.
+Dialogue: 0,0:12:51.61,0:12:53.70,Default,,0,0,0,,[telephone ringing]
+Dialogue: 0,0:12:55.61,0:12:57.57,Default,,0,0,0,,That Lucky knows somethin'
+Dialogue: 0,0:12:57.61,0:12:59.70,Default,,0,0,0,,and I wanna know it, too.
+Dialogue: 0,0:13:03.62,0:13:05.58,Default,,0,0,0,,Be persuasive.
+Dialogue: 0,0:13:09.04,0:13:11.42,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:13:40.70,0:13:43.75,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:14:04.43,0:14:07.48,Default,,0,0,0,,- Huh?
+Dialogue: 0,0:14:07.51,0:14:10.14,Default,,0,0,0,,You have that bewildered look.
+Dialogue: 0,0:14:10.18,0:14:12.72,Default,,0,0,0,,But your sort always does.
+Dialogue: 0,0:14:12.77,0:14:15.44,Default,,0,0,0,,I ain't lost.
+Dialogue: 0,0:14:15.48,0:14:16.69,Default,,0,0,0,,I wanna know how come
+Dialogue: 0,0:14:16.73,0:14:19.40,Default,,0,0,0,,you always win, Mr. Lucky.
+Dialogue: 0,0:14:19.44,0:14:21.48,Default,,0,0,0,,It's quite simple, actually.
+Dialogue: 0,0:14:21.53,0:14:24.20,Default,,0,0,0,,I fix the games.
+Dialogue: 0,0:14:24.24,0:14:26.58,Default,,0,0,0,,You can't fix all those sports.
+Dialogue: 0,0:14:26.62,0:14:28.21,Default,,0,0,0,,Nobody can.
+Dialogue: 0,0:14:29.08,0:14:30.42,Default,,0,0,0,,Oh, ye of little brain
+Dialogue: 0,0:14:30.45,0:14:32.54,Default,,0,0,0,,allow me to illustrate.
+Dialogue: 0,0:14:33.41,0:14:34.62,Default,,0,0,0,,Here.
+Dialogue: 0,0:14:34.67,0:14:36.51,Default,,0,0,0,,You can read, can't you?
+Dialogue: 0,0:14:42.13,0:14:43.22,Default,,0,0,0,,"Boo?"
+Dialogue: 0,0:14:43.26,0:14:45.97,Default,,0,0,0,,Hey, is this some kinda joke?
+Dialogue: 0,0:14:46.01,0:14:48.72,Default,,0,0,0,,It's no joke, I assure you.
+Dialogue: 0,0:14:48.76,0:14:50.76,Default,,0,0,0,,It's the fear of victory
+Dialogue: 0,0:14:50.81,0:14:52.94,Default,,0,0,0,,and the agony of...
+Dialogue: 0,0:14:52.98,0:14:54.52,Default,,0,0,0,,...the Scarecrow!
+Dialogue: 0,0:14:55.35,0:14:56.64,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:14:56.69,0:14:59.03,Default,,0,0,0,,So, now you understand step one
+Dialogue: 0,0:14:59.07,0:15:02.37,Default,,0,0,0,,in how I fix
+Dialogue: 0,0:15:02.40,0:15:05.24,Default,,0,0,0,,I shall proceed to step two.
+Dialogue: 0,0:15:05.28,0:15:07.91,Default,,0,0,0,,No. No. Get away!
+Dialogue: 0,0:15:07.95,0:15:09.29,Default,,0,0,0,,[cackling]
+Dialogue: 0,0:15:09.33,0:15:11.29,Default,,0,0,0,,[growling]
+Dialogue: 0,0:15:16.67,0:15:18.76,Default,,0,0,0,,He's gonna get me.
+Dialogue: 0,0:15:18.79,0:15:23.17,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:15:23.21,0:15:26.71,Default,,0,0,0,,That's how we found him. Scared
+Dialogue: 0,0:15:26.76,0:15:28.80,Default,,0,0,0,,I've never seen
+Dialogue: 0,0:15:28.85,0:15:30.73,Default,,0,0,0,,You haven't been watching
+Dialogue: 0,0:15:30.76,0:15:32.76,Default,,0,0,0,,Sports?
+Dialogue: 0,0:15:32.81,0:15:34.65,Default,,0,0,0,,Oh, you mean those athletes?
+Dialogue: 0,0:15:34.68,0:15:36.10,Default,,0,0,0,,What's that got to do with--
+Dialogue: 0,0:15:36.14,0:15:38.48,Default,,0,0,0,,Put two and two together,
+Dialogue: 0,0:15:38.52,0:15:41.06,Default,,0,0,0,,'That goon in there works
+Dialogue: 0,0:15:41.11,0:15:44.57,Default,,0,0,0,,And word has it, he's been
+Dialogue: 0,0:15:44.61,0:15:46.24,Default,,0,0,0,,You're telling me that
+Dialogue: 0,0:15:46.28,0:15:47.70,Default,,0,0,0,,that walking pile of straw
+Dialogue: 0,0:15:47.74,0:15:49.95,Default,,0,0,0,,scares the stuffing
+Dialogue: 0,0:15:49.99,0:15:52.33,Default,,0,0,0,,And then bets
+Dialogue: 0,0:15:52.37,0:15:54.66,Default,,0,0,0,,Exactly, a perfect way
+Dialogue: 0,0:15:54.70,0:15:57.70,Default,,0,0,0,,some quick cash
+Dialogue: 0,0:15:58.46,0:16:00.55,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:03.67,0:16:05.38,Default,,0,0,0,,Steady, Dick.
+Dialogue: 0,0:16:05.42,0:16:07.05,Default,,0,0,0,,You can do it.
+Dialogue: 0,0:16:08.72,0:16:11.93,Default,,0,0,0,,No, I'm not afraid.
+Dialogue: 0,0:16:11.97,0:16:13.68,Default,,0,0,0,,I'm not afraid.
+Dialogue: 0,0:16:13.72,0:16:15.18,Default,,0,0,0,,I'm not...
+Dialogue: 0,0:16:15.22,0:16:16.43,Default,,0,0,0,,No!
+Dialogue: 0,0:16:22.23,0:16:23.36,Default,,0,0,0,,[panting]
+Dialogue: 0,0:16:23.40,0:16:25.44,Default,,0,0,0,,I learned to walk
+Dialogue: 0,0:16:25.49,0:16:28.53,Default,,0,0,0,,Now I can't stand on
+Dialogue: 0,0:16:28.57,0:16:32.32,Default,,0,0,0,,I'm, I'm no good
+Dialogue: 0,0:16:32.37,0:16:33.66,Default,,0,0,0,,Easy, Dick.
+Dialogue: 0,0:16:33.70,0:16:35.54,Default,,0,0,0,,It's bound to wear off.
+Dialogue: 0,0:16:35.58,0:16:37.79,Default,,0,0,0,,But in the meantime,
+Dialogue: 0,0:16:37.83,0:16:39.37,Default,,0,0,0,,Regain control.
+Dialogue: 0,0:16:39.42,0:16:40.80,Default,,0,0,0,,'Come on. '
+Dialogue: 0,0:16:40.83,0:16:41.96,Default,,0,0,0,,Where?
+Dialogue: 0,0:16:43.54,0:16:45.54,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:16:45.59,0:16:47.55,Default,,0,0,0,,The Gotham Knights
+Dialogue: 0,0:16:47.59,0:16:50.93,Default,,0,0,0,,thanks to their quarterback,
+Dialogue: 0,0:16:50.97,0:16:54.89,Default,,0,0,0,,You think he's gonna...
+Dialogue: 0,0:16:54.93,0:16:57.43,Default,,0,0,0,,I'd say it's a good bet.
+Dialogue: 0,0:16:57.48,0:16:59.40,Default,,0,0,0,,[sighing]
+Dialogue: 0,0:16:59.44,0:17:01.82,Default,,0,0,0,,I'll only get in the way.
+Dialogue: 0,0:17:01.86,0:17:03.99,Default,,0,0,0,,You can be my extra set of eyes.
+Dialogue: 0,0:17:04.02,0:17:05.15,Default,,0,0,0,,'Get in. '
+Dialogue: 0,0:17:05.19,0:17:07.44,Default,,0,0,0,,'I'll drive real slow. '
+Dialogue: 0,0:17:07.49,0:17:09.53,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:17:17.04,0:17:20.08,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:17:34.14,0:17:35.89,Default,,0,0,0,,Okay, Robin.
+Dialogue: 0,0:17:35.93,0:17:37.72,Default,,0,0,0,,Get it together.
+Dialogue: 0,0:17:45.57,0:17:47.15,Default,,0,0,0,,Telegram for Mitch Nole.
+Dialogue: 0,0:17:47.19,0:17:49.57,Default,,0,0,0,,No! What? What's wrong?
+Dialogue: 0,0:17:49.61,0:17:51.07,Default,,0,0,0,,All I did was double-park.
+Dialogue: 0,0:17:51.11,0:17:52.74,Default,,0,0,0,,I'll move it! I swear!
+Dialogue: 0,0:17:57.12,0:18:00.21,Default,,0,0,0,,[audience cheering]
+Dialogue: 0,0:18:12.01,0:18:15.10,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:18:26.52,0:18:28.56,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:18:35.99,0:18:37.87,Default,,0,0,0,,Alright, Scarecrow.
+Dialogue: 0,0:18:37.91,0:18:39.87,Default,,0,0,0,,What's your game plan this time?
+Dialogue: 0,0:18:50.09,0:18:51.17,Default,,0,0,0,,Hut!
+Dialogue: 0,0:18:51.21,0:18:53.30,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:58.60,0:19:00.27,Default,,0,0,0,,[blows whistle]
+Dialogue: 0,0:19:00.31,0:19:01.65,Default,,0,0,0,,(Boseman)
+Dialogue: 0,0:19:01.68,0:19:03.06,Default,,0,0,0,,'the Colonials apart. '
+Dialogue: 0,0:19:03.10,0:19:04.56,Default,,0,0,0,,Four hundred yards passing
+Dialogue: 0,0:19:04.60,0:19:06.35,Default,,0,0,0,,and the game's not over yet.
+Dialogue: 0,0:19:06.40,0:19:07.99,Default,,0,0,0,,There's enough powder
+Dialogue: 0,0:19:08.02,0:19:09.90,Default,,0,0,0,,to panic a pachyderm!
+Dialogue: 0,0:19:12.11,0:19:13.95,Default,,0,0,0,,Hut, hut!
+Dialogue: 0,0:19:13.99,0:19:16.08,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:21.91,0:19:23.66,Default,,0,0,0,,He should be prostrating himself
+Dialogue: 0,0:19:23.70,0:19:24.95,Default,,0,0,0,,crying for mercy.
+Dialogue: 0,0:19:25.00,0:19:27.17,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:19:28.29,0:19:29.75,Default,,0,0,0,,(Scarecrow)
+Dialogue: 0,0:19:29.79,0:19:31.08,Default,,0,0,0,,You're aware that gambling
+Dialogue: 0,0:19:31.13,0:19:33.26,Default,,0,0,0,,is illegal in Gotham?
+Dialogue: 0,0:19:33.30,0:19:35.30,Default,,0,0,0,,I need the money, Batman.
+Dialogue: 0,0:19:35.34,0:19:37.88,Default,,0,0,0,,You know the cost
+Dialogue: 0,0:19:37.93,0:19:39.47,Default,,0,0,0,,And it will take
+Dialogue: 0,0:19:39.51,0:19:41.93,Default,,0,0,0,,to bring every
+Dialogue: 0,0:19:41.97,0:19:44.31,Default,,0,0,0,,to their knees, kissing my feet.
+Dialogue: 0,0:19:45.18,0:19:46.64,Default,,0,0,0,,No closer, Batman.
+Dialogue: 0,0:19:46.69,0:19:47.98,Default,,0,0,0,,Unless you want a stampede
+Dialogue: 0,0:19:48.02,0:19:49.69,Default,,0,0,0,,of half-crazed humanity
+Dialogue: 0,0:19:49.73,0:19:51.57,Default,,0,0,0,,crushing and clawing each other.
+Dialogue: 0,0:19:51.61,0:19:53.45,Default,,0,0,0,,(Robin)
+Dialogue: 0,0:19:58.07,0:20:00.07,Default,,0,0,0,,Come on, Robin.
+Dialogue: 0,0:20:00.12,0:20:01.66,Default,,0,0,0,,Get a grip.
+Dialogue: 0,0:20:04.37,0:20:06.41,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:20:07.96,0:20:10.00,Default,,0,0,0,,Now, what guarantee
+Dialogue: 0,0:20:10.04,0:20:12.46,Default,,0,0,0,,do I have you won't follow me?
+Dialogue: 0,0:20:12.50,0:20:14.38,Default,,0,0,0,,You have my word, Scarecrow.
+Dialogue: 0,0:20:14.42,0:20:16.63,Default,,0,0,0,,Just don't drop the vial.
+Dialogue: 0,0:20:16.67,0:20:18.13,Default,,0,0,0,,Actually, Batman
+Dialogue: 0,0:20:18.18,0:20:19.85,Default,,0,0,0,,I'd prefer a little insurance
+Dialogue: 0,0:20:19.89,0:20:22.39,Default,,0,0,0,,that you'll be
+Dialogue: 0,0:20:24.14,0:20:26.14,Default,,0,0,0,,[glass clinking]
+Dialogue: 0,0:20:37.07,0:20:39.16,Default,,0,0,0,,[audience applauding]
+Dialogue: 0,0:20:40.11,0:20:41.24,Default,,0,0,0,,[grappling gun shot]
+Dialogue: 0,0:20:42.16,0:20:44.25,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:20:47.12,0:20:48.41,Default,,0,0,0,,thud
+Dialogue: 0,0:20:50.42,0:20:52.26,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:20:53.88,0:20:55.26,Default,,0,0,0,,(Boseman)
+Dialogue: 0,0:20:55.30,0:20:57.68,Default,,0,0,0,,'This could mean disaster
+Dialogue: 0,0:20:57.72,0:20:59.64,Default,,0,0,0,,[audience booing]
+Dialogue: 0,0:20:59.68,0:21:01.52,Default,,0,0,0,,'Wait. Look at that!'
+Dialogue: 0,0:21:04.10,0:21:05.27,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:21:05.31,0:21:07.19,Default,,0,0,0,,'What a recovery!'
+Dialogue: 0,0:21:07.23,0:21:09.15,Default,,0,0,0,,[whistle blowing]
+Dialogue: 0,0:21:11.65,0:21:13.36,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:21:15.82,0:21:17.32,Default,,0,0,0,,I also snagged a helmet
+Dialogue: 0,0:21:17.36,0:21:19.20,Default,,0,0,0,,that had some of this in it.
+Dialogue: 0,0:21:19.24,0:21:21.95,Default,,0,0,0,,Looks like you've got
+Dialogue: 0,0:21:21.99,0:21:24.03,Default,,0,0,0,,Yeah. I'm gettin' there.
+Dialogue: 0,0:21:25.53,0:21:26.82,Default,,0,0,0,,(Boseman on TV)
+Dialogue: 0,0:21:26.87,0:21:28.96,Default,,0,0,0,,'no time signing Brian Rogers'
+Dialogue: 0,0:21:29.00,0:21:30.33,Default,,0,0,0,,'making our local champ'
+Dialogue: 0,0:21:30.37,0:21:32.41,Default,,0,0,0,,'their first-round draft pick. '
+Dialogue: 0,0:21:32.46,0:21:35.17,Default,,0,0,0,,Looks like your friend
+Dialogue: 0,0:21:35.21,0:21:37.46,Default,,0,0,0,,Yeah, I can't wait
+Dialogue: 0,0:21:37.50,0:21:39.96,Default,,0,0,0,,You can always send a telegram.
+Dialogue: 0,0:21:44.72,0:21:47.22,Default,,0,0,0,,[theme music]
